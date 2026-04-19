@@ -1,0 +1,312 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f2f6fb;
+  color: #25303b;
+}
+
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+header {
+  margin-bottom: 24px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+header p {
+  margin: 8px 0 0;
+  color: #536274;
+}
+
+.panel {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(34, 48, 79, 0.08);
+  margin-bottom: 24px;
+  padding: 24px;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.card {
+  border: 1px solid #e6ecf4;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+input,
+textarea,
+select,
+button {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  border: 1px solid #cbd3de;
+  border-radius: 10px;
+  background: #fff;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: #2563eb;
+  color: white;
+  transition: background 0.2s ease;
+}
+
+button:disabled {
+  background: #94b7f4;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: white;
+}
+
+.status-pill.ok {
+  background: #16a34a;
+}
+
+.status-pill.warn {
+  background: #f59e0b;
+}
+
+.status-pill.danger {
+  background: #dc2626;
+}
+
+.log-panel {
+  background: #eef4ff;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.device-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.device-info-left,
+.device-info-right {
+  background: rgba(13, 110, 253, 0.05);
+  padding: 14px;
+  border-radius: 12px;
+}
+
+.device-info-right ul,
+.device-info-left ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.chart-card {
+  display: grid;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 18px;
+  border: 1px solid #e6ecf4;
+  background: #ffffff;
+}
+
+.bar-legend {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(120px, 1fr));
+  gap: 16px;
+}
+
+.bar-item {
+  padding: 18px;
+  border: 1px solid #e6ecf4;
+  border-radius: 14px;
+  text-align: center;
+  background: #f8fafc;
+}
+
+.bar-label {
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.bar-graph {
+  width: 100%;
+  height: 24px;
+  border-radius: 999px;
+  background: #e5e7eb;
+  overflow: hidden;
+}
+
+.bar-fill {
+  min-width: 12px;
+  height: 100%;
+  transition: width 0.4s ease;
+}
+
+.bar-fill {
+  height: 100%;
+}
+
+.bar-fill.complete {
+  background: #16a34a;
+}
+
+.bar-fill.pending {
+  background: #f59e0b;
+}
+
+.bar-fill.overdue {
+  background: #dc2626;
+}
+
+.image-preview {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.image-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 120px;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  background: #ffffff;
+  font-size: 12px;
+  color: #334155;
+}
+
+.image-item-meta {
+  text-align: center;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.image-select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.image-delete {
+  padding: 6px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #334155;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.image-delete:hover {
+  background: #e2e8f0;
+}
+
+.small-text {
+  margin: 6px 0 12px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.loto-model-list {
+  padding: 10px 0;
+}
+
+.loto-model-steps {
+  display: grid;
+  gap: 8px;
+}
+
+.loto-model-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.loto-steps {
+  display: grid;
+  gap: 8px;
+}
+
+.loto-step {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.completion-checks {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.completion-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: #f8fafc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.image-preview img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+}
+
+@media (max-width: 720px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
